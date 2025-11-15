@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VibeCoding PRD Co-pilot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'gray-900': '#121212',
+              'gray-800': '#1E1E1E',
+              'gray-700': '#2D2D2D',
+              'gray-600': '#3C3C3C',
+              'gray-500': '#8A8A8A',
+              'primary': '#8A2BE2',
+              'primary-hover': '#9932CC',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @keyframes blink {
+        50% { opacity: 0; }
+      }
+      .blinking-cursor {
+        animation: blink 1s step-end infinite;
+        display: inline-block;
+        width: 2px;
+        height: 1em;
+        background-color: currentColor;
+        margin-left: 2px;
+        vertical-align: text-bottom;
+      }
+    </style>
+    <!-- 
+      For a real Google Drive integration, you would load the Google API and Identity scripts here.
+      These scripts enable the OAuth 2.0 flow and the Google Picker API.
+      You would need to get a Client ID and API Key from the Google Cloud Console.
+      
+      <script async defer src="https://apis.google.com/js/api.js"></script>
+      <script async defer src="https://accounts.google.com/gsi/client"></script>
+    -->
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-900 text-white">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "VibeCoding PRD Co-pilot",
+  "description": "A collaborative, multi-modal AI-powered application to build Product Requirement Documents by ingesting context from videos, images, audio, live conversations, and existing codebases.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
